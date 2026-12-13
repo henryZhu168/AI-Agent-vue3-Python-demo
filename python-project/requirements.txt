@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sse-starlette
+python-dotenv
+requests
+langchain
+langchain-openai
+langgraph
+hanlp
+openai
+httpx

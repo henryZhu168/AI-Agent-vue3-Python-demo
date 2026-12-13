@@ -40,3 +40,5 @@ pip install -r requirements.txt
 ```bash
 uvicorn main:app
 ```
+
+###  注意 目前更新python项目代码之后，需要重新启动服务，或者删除python-project/__pycache__缓存文件再重启服务

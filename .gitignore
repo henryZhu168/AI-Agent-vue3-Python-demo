@@ -1,3 +1,5 @@
 python-project/deepseek开发者参数.txt
 python-project/.env
 vue-project/node_modules
+vue-project/.vscode
+python-project/.venv

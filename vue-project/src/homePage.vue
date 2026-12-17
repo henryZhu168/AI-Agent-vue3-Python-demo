@@ -45,7 +45,6 @@
   <script setup lang=ts>
   import { ref, watch, nextTick, onMounted, defineAsyncComponent } from 'vue'
   import { fetchEventSource } from '@microsoft/fetch-event-source'
-  import { el } from 'element-plus/es/locales.mjs'
   const calculatorChat = defineAsyncComponent(()=>import('@/components/aiAgentChat.vue'))
   const inputText = ref('')
   const list = ref<any>([])

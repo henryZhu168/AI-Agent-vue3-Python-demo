@@ -4,13 +4,17 @@ import { createRouter, createWebHistory } from 'vue-router'
 const routes = [
   {
     path: '/',
+    redirect: '/home'
+  },
+  {
+    path: '/home',
     name: 'home',
-    component: () => import('@/home.vue')
+    component: () => import('@/homePage.vue')
   },
   {
     path: '/demo',
     name: 'demo',
-    component: () => import('@/demo/parent.vue')
+    component: () => import('@/demo/Parent.vue')
   }
 ]
 

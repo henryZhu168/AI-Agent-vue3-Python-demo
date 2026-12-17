@@ -1,5 +1,6 @@
 python-project/.env
 vue-project/node_modules
 vue-project/.vscode
+vue-project/src/demo
 python-project/.venv
 python-project/__pycache__

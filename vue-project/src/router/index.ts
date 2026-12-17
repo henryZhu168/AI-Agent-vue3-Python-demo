@@ -5,7 +5,12 @@ const routes = [
   {
     path: '/',
     name: 'home',
-    component: () => import('@/App.vue')
+    component: () => import('@/home.vue')
+  },
+  {
+    path: '/demo',
+    name: 'demo',
+    component: () => import('@/demo/parent.vue')
   }
 ]
 
